@@ -1,10 +1,19 @@
 {
     "name": "Lang",
     "alias": "Lang",
-    "description": "",
-    "keywords": [],
+    "description": "Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel. Successore: module_lang_fila5.",
+    "keywords": [
+        "i18n",
+        "localization",
+        "translations",
+        "laravel",
+        "laravel-module",
+        "laraxot",
+        "php",
+        "legacy"
+    ],
     "active": 1,
-    "priority":4,
+    "priority": 4,
     "order": 4,
     "providers": [
         "Modules\\Lang\\Providers\\LangServiceProvider"

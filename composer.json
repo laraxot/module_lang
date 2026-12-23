@@ -1,6 +1,6 @@
 {
     "name": "laraxot/module_lang",
-    "description": "",
+    "description": "Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel. Successore: module_lang_fila5.",
     "license": "MIT",
     "authors": [
         {
@@ -64,5 +64,16 @@
         }
     },
     "minimum-stability": "dev",
-    "prefer-stable": true
+    "prefer-stable": true,
+    "homepage": "https://github.com/laraxot/module_lang",
+    "keywords": [
+        "i18n",
+        "localization",
+        "translations",
+        "laravel",
+        "laravel-module",
+        "laraxot",
+        "php",
+        "legacy"
+    ]
 }
