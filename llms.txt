@@ -1,0 +1,16 @@
+﻿# Lang (legacy)
+
+> Modulo di internazionalizzazione Laraxot di vecchia generazione: traduzioni, lingue e localizzazione per applicazioni Laravel.
+
+- [Lang (legacy)](https://docs.example.com/readme.md): Lang (legacy)
+- [Jigsaw Docs Starter Template](https://docs.example.com/docs/readme.md): This is a starter template for creating a beautiful, customizable documentation site for your project with minimal effort. You’ll only have to change a few settings and you’re ready to go.
+- [Changelog](https://docs.example.com/changelog.md): All notable changes to :package_name will be documented in this file.
+
+## Jigsaw Docs Starter Template
+
+### Manuali — module_lang
+
+- [Manuali — module_lang](https://docs.example.com/docs/manuals/readme.md): Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel. Successore: module_lang_fila5.
+- [Admin — module_lang](https://docs.example.com/docs/manuals/admin.md): Configurazione e gestione dal pannello (Filament dove presente): Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel. Successore: module_lang_fila5.
+- [Superadmin — module_lang](https://docs.example.com/docs/manuals/superadmin.md): Installazione, branch master, aggiornamenti e difetti noti (vedi registro bonifica pagina2/module_lang/difetti.md nel second brain). Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel.
+- [Utente — module_lang](https://docs.example.com/docs/manuals/user.md): Uso quotidiano: Modulo Lang Laraxot legacy: traduzioni, lingue e localizzazione per Laravel. Successore: module_lang_fila5.
